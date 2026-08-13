@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" fill="none">
+  <!-- Card Back -->
+  <rect x="75" y="30" width="150" height="210" rx="8" fill="#1a1a2e"/>
+  <rect x="80" y="35" width="140" height="200" rx="6" fill="#dc2626"/>
+  
+  <!-- Pokeball Design -->
+  <circle cx="150" cy="135" r="40" fill="white"/>
+  <path d="M110 135 A40 40 0 0 1 190 135" fill="#dc2626"/>
+  <circle cx="150" cy="135" r="12" fill="white" stroke="#1a1a2e" stroke-width="3"/>
+  
+  <!-- Text -->
+  <text x="150" y="200" text-anchor="middle" font-size="10" font-weight="bold" fill="white">POKEMON</text>
+  
+  <!-- Shine -->
+  <rect x="75" y="30" width="150" height="210" rx="8" fill="url(#shine2)" opacity="0.15"/>
+  
+  <defs>
+    <linearGradient id="shine2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="50%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="white"/>
+    </linearGradient>
+  </defs>
+</svg>

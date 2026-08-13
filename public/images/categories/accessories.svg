@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" fill="none">
+  <!-- Binder -->
+  <rect x="60" y="50" width="100" height="300" rx="6" fill="#1e293b"/>
+  <rect x="65" y="55" width="90" height="290" rx="4" fill="#334155"/>
+  
+  <!-- Binder Rings -->
+  <circle cx="75" cy="100" r="6" fill="#94a3b8"/>
+  <circle cx="75" cy="150" r="6" fill="#94a3b8"/>
+  <circle cx="75" cy="200" r="6" fill="#94a3b8"/>
+  
+  <!-- Card Sleeves -->
+  <rect x="180" y="80" width="80" height="120" rx="4" fill="#dc2626"/>
+  <rect x="185" y="85" width="70" height="110" rx="3" fill="#ef4444"/>
+  <rect x="195" y="100" width="50" height="40" rx="2" fill="#fef2f2"/>
+  
+  <!-- Deck Box -->
+  <rect x="180" y="220" width="80" height="100" rx="4" fill="#7c3aed"/>
+  <rect x="185" y="225" width="70" height="90" rx="3" fill="#8b5cf6"/>
+  <rect x="195" y="240" width="50" height="15" rx="2" fill="#c4b5fd"/>
+  
+  <!-- Shine -->
+  <rect x="60" y="50" width="100" height="300" rx="6" fill="url(#shine5)" opacity="0.05"/>
+  
+  <defs>
+    <linearGradient id="shine5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="white"/>
+      <stop offset="50%" stop-color="transparent"/>
+      <stop offset="100%" stop-color="white"/>
+    </linearGradient>
+  </defs>
+</svg>
